@@ -58,30 +58,18 @@ export const translations = {
       title: "Pricing & packages",
       subtitle: "Simple, transparent, and affordable",
       badge: "Pricing & packages",
-      popularBadge: "Most Popular",
       fromOnly: "From",
       perMonth: "month",
+      priceValue: "200",
+      priceDetail: "The final price is shaped by the size of your pool and the services you need.",
       priceNote: "*Final price depends on pool size and services",
       ctaPrimary: "Request free estimate",
       ctaSecondary: "Call now",
-      lite: {
-        name: "Lite",
-        visits: "2 visits per week",
-        price: "180",
-        features: ["Regular cleaning & maintenance", "Professional equipment inspection", "Complete chemical balance control", "Guaranteed crystal clear water"]
-      },
-      professional: {
         name: "Professional",
         visits: "3 visits per week",
         price: "220",
         features: ["Regular cleaning & maintenance", "Professional equipment inspection", "Complete chemical balance control", "Guaranteed crystal clear water", "Chemical supply included", "Emergency service 24/7", "Garden maintenance"]
       },
-      premium: {
-        name: "Premium",
-        visits: "6 visits per week",
-        price: "400",
-        features: ["Daily cleaning & maintenance", "Professional equipment inspection", "Complete chemical balance control", "Guaranteed crystal clear water", "Chemical supply included", "Emergency service 24/7", "Garden maintenance", "Priority support"]
-      }
     },
     reviews: {
       title: "What our clients say",
@@ -245,30 +233,18 @@ export const translations = {
       title: "Τιμές & πακέτα",
       subtitle: "Απλά, διαφανή και προσιτά",
       badge: "Τιμές & πακέτα",
-      popularBadge: "Πιο δημοφιλές",
       fromOnly: "Από",
       perMonth: "μήνα",
+      priceValue: "200",
+      priceDetail: "Η τελική τιμή διαμορφώνεται ανάλογα με το μέγεθος της πισίνας και τις υπηρεσίες που χρειάζεστε.",
       priceNote: "*Η τελική τιμή εξαρτάται από το μέγεθος και τις υπηρεσίες",
       ctaPrimary: "Ζητήστε δωρεάν εκτίμηση",
       ctaSecondary: "Καλέστε τώρα",
-      lite: {
-        name: "Lite",
-        visits: "2 επισκέψεις την εβδομάδα",
-        price: "180",
-        features: ["Τακτικός καθαρισμός & συντήρηση", "Επαγγελματικός έλεγχος εξοπλισμού", "Πλήρης έλεγχος χημικής ισορροπίας", "Εγγύηση κρυστάλλινου νερού"]
-      },
-      professional: {
         name: "Professional",
         visits: "3 επισκέψεις την εβδομάδα",
         price: "220",
         features: ["Τακτικός καθαρισμός & συντήρηση", "Επαγγελματικός έλεγχος εξοπλισμού", "Πλήρης έλεγχος χημικής ισορροπίας", "Εγγύηση κρυστάλλινου νερού", "Παροχή χημικών προϊόντων", "Υπηρεσία έκτακτης ανάγκης 24/7", "Συντήρηση κήπου"]
       },
-      premium: {
-        name: "Premium",
-        visits: "6 επισκέψεις την εβδομάδα",
-        price: "400",
-        features: ["Καθημερινός καθαρισμός & συντήρηση", "Επαγγελματικός έλεγχος εξοπλισμού", "Πλήρης έλεγχος χημικής ισορροπίας", "Εγγύηση κρυστάλλινου νερού", "Παροχή χημικών προϊόντων", "Υπηρεσία έκτακτης ανάγκης 24/7", "Συντήρηση κήπου", "Προτεραιότητα υποστήριξης"]
-      }
     },
     reviews: {
       title: "Τι λένε οι πελάτες μας",
