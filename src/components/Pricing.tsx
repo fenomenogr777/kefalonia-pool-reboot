@@ -60,7 +60,7 @@ const Pricing = () => {
             {/* Detail */}
             <div className="p-10 sm:p-12 border-t md:border-t-0 md:border-l border-border bg-secondary/30 flex flex-col items-center justify-center text-center md:items-start md:text-left">
               <div className="w-10 h-0.5 bg-primary mb-6" />
-              <p className="text-body text-foreground leading-relaxed max-w-sm mb-8">
+              <p className="text-base text-foreground leading-relaxed max-w-sm mb-8">
                 {t.pricing.priceDetail}
               </p>
               <Button
