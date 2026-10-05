@@ -227,8 +227,8 @@ export const translations = {
     pricing: {
       title: "Τιμές & πακέτα",
       subtitle: "Απλά, διαφανή και προσιτά",
-      badge: "Τιμές & πακέτα",
-      fromOnly: "Από",
+      badge: "ΤΙΜΕΣ & ΠΑΚΕΤΑ",
+      fromOnly: "ΑΠΟ",
       perMonth: "μήνα",
       priceValue: "200",
       priceDetail: "Η τελική τιμή διαμορφώνεται ανάλογα με το μέγεθος της πισίνας και τις υπηρεσίες που χρειάζεστε.",

@@ -111,7 +111,7 @@ const Contact = () => {
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
           <span className="text-sm font-semibold text-primary tracking-widest uppercase mb-4 block">
-            Επικοινωνήστε
+            ΕΠΙΚΟΙΝΩΝΗΣΤΕ
           </span>
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-semibold text-charcoal mb-4">
             {t.contact.title}
