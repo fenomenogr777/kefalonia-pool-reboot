@@ -61,7 +61,7 @@ export const translations = {
       fromOnly: "From",
       perMonth: "month",
       priceValue: "200",
-      priceDetail: PLACEHOLDER,
+      priceDetail: "Η τελική τιμή διαμορφώνεται ανάλογα με το μέγεθος της πισίνας και τις υπηρεσίες που χρειάζεστε.",
       priceNote: "*Final price depends on pool size and services",
       ctaPrimary: "Request free estimate",
       ctaSecondary: "Call now",
