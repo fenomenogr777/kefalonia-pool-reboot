@@ -58,30 +58,13 @@ export const translations = {
       title: "Pricing & packages",
       subtitle: "Simple, transparent, and affordable",
       badge: "Pricing & packages",
-      popularBadge: "Most Popular",
       fromOnly: "From",
       perMonth: "month",
+      priceValue: "200",
+      priceDetail: "The final price is shaped by the size of your pool and the services you need.",
       priceNote: "*Final price depends on pool size and services",
       ctaPrimary: "Request free estimate",
       ctaSecondary: "Call now",
-      lite: {
-        name: "Lite",
-        visits: "2 visits per week",
-        price: "180",
-        features: ["Regular cleaning & maintenance", "Professional equipment inspection", "Complete chemical balance control", "Guaranteed crystal clear water"]
-      },
-      professional: {
-        name: "Professional",
-        visits: "3 visits per week",
-        price: "220",
-        features: ["Regular cleaning & maintenance", "Professional equipment inspection", "Complete chemical balance control", "Guaranteed crystal clear water", "Chemical supply included", "Emergency service 24/7", "Garden maintenance"]
-      },
-      premium: {
-        name: "Premium",
-        visits: "6 visits per week",
-        price: "400",
-        features: ["Daily cleaning & maintenance", "Professional equipment inspection", "Complete chemical balance control", "Guaranteed crystal clear water", "Chemical supply included", "Emergency service 24/7", "Garden maintenance", "Priority support"]
-      }
     },
     reviews: {
       title: "What our clients say",
@@ -245,30 +228,11 @@ export const translations = {
       title: "Τιμές & πακέτα",
       subtitle: "Απλά, διαφανή και προσιτά",
       badge: "Τιμές & πακέτα",
-      popularBadge: "Πιο δημοφιλές",
       fromOnly: "Από",
       perMonth: "μήνα",
       priceNote: "*Η τελική τιμή εξαρτάται από το μέγεθος και τις υπηρεσίες",
       ctaPrimary: "Ζητήστε δωρεάν εκτίμηση",
       ctaSecondary: "Καλέστε τώρα",
-      lite: {
-        name: "Lite",
-        visits: "2 επισκέψεις την εβδομάδα",
-        price: "180",
-        features: ["Τακτικός καθαρισμός & συντήρηση", "Επαγγελματικός έλεγχος εξοπλισμού", "Πλήρης έλεγχος χημικής ισορροπίας", "Εγγύηση κρυστάλλινου νερού"]
-      },
-      professional: {
-        name: "Professional",
-        visits: "3 επισκέψεις την εβδομάδα",
-        price: "220",
-        features: ["Τακτικός καθαρισμός & συντήρηση", "Επαγγελματικός έλεγχος εξοπλισμού", "Πλήρης έλεγχος χημικής ισορροπίας", "Εγγύηση κρυστάλλινου νερού", "Παροχή χημικών προϊόντων", "Υπηρεσία έκτακτης ανάγκης 24/7", "Συντήρηση κήπου"]
-      },
-      premium: {
-        name: "Premium",
-        visits: "6 επισκέψεις την εβδομάδα",
-        price: "400",
-        features: ["Καθημερινός καθαρισμός & συντήρηση", "Επαγγελματικός έλεγχος εξοπλισμού", "Πλήρης έλεγχος χημικής ισορροπίας", "Εγγύηση κρυστάλλινου νερού", "Παροχή χημικών προϊόντων", "Υπηρεσία έκτακτης ανάγκης 24/7", "Συντήρηση κήπου", "Προτεραιότητα υποστήριξης"]
-      }
     },
     reviews: {
       title: "Τι λένε οι πελάτες μας",
@@ -281,6 +245,8 @@ export const translations = {
           rating: 5,
           text: "Απίστευτα τέλεια υπηρεσία, με τον πιο ευγενικό άνθρωπο. Απολαύσαμε πολύ τη διαμονή μας στη βίλα και η πισίνα ήταν πεντακάθαρη και διασκεδαστική.",
           date: "πριν 1 μήνα",
+      priceValue: "200",
+      priceDetail: "Η τελική τιμή διαμορφώνεται ανάλογα με το μέγεθος της πισίνας και τις υπηρεσίες που χρειάζεστε.",
           link: "https://www.google.com/search?sa=X&sca_esv=c8d5800589570891&tbm=lcl&q=Clean+Pool+Kefalonia+%E2%80%93+%CE%A3%CF%85%CE%BD%CF%84%CE%AE%CF%81%CE%B7%CF%83%CE%B7+%26+%CE%9A%CE%B1%CE%B8%CE%B1%CF%81%CE%B9%CF%83%CE%BC%CF%8C%CF%82+%CE%A0%CE%B9%CF%83%CE%AF%CE%BD%CE%B1%CF%82+%CE%91%CE%BE%CE%B9%CE%BF%CE%BB%CE%BF%CE%B3%CE%AE%CF%83%CE%B5%CE%B9%CF%82&rflfq=1&num=20&stick=H4sIAAAAAAAAAONgkxIxNDE0NzC2MDCyMDQyMTGzMLK0MN3AyPiKMcs5JzUxTyEgPz9HwTs1LTEnPy8zUeFRw2SFc4vPt57be77l3Lrzjee2n28-t11BTeHcrHMbz-04txEotBMotOd8z_kmhXMLwJz15_YCJYDcief2ndt5bv-53UC8Gai9-dxWoIKmRax0tAwAyiZD0fUAAAA&rldimm=14170380281244682985&hl=el-GR&ved=2ahUKEwi157DLx9WQAxUwS_EDHdyHC-wQ9fQKegQISBAF&biw=1920&bih=911&dpr=1#lkt=LocalPoiReviews",
           photoUrl: "https://lh3.googleusercontent.com/a/ACg8ocKZLFqxf3uTXqJVfE8NxLJYzHQPfL-1YxQZJxZxM8dYoYMRLg=s120-c-rp-mo-br100"
         },
