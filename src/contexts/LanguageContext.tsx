@@ -12,7 +12,9 @@ const LanguageContext = createContext<LanguageContextType | undefined>(undefined
 export const LanguageProvider = ({ children }: { children: ReactNode }) => {
   const [language, setLanguage] = useState<Language>("el");
 
-  const t = translations[language];
+  // Fallback keeps the UI rendering even if a language key is ever missing or
+  // arrives undefined mid hot-reload, instead of blanking the whole page.
+  const t = translations[language] ?? translations.el;
 
   return (
     <LanguageContext.Provider value={{ language, setLanguage, t }}>
