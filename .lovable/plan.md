@@ -30,5 +30,5 @@
 ## Τεχνικές αλλαγές
 
 - `src/components/Pricing.tsx` — αφαίρεση του `packages` array και του map, του popular badge (Star), των feature checkmarks και του gradient border. Νέα διάταξη: `grid md:grid-cols-2` μέσα σε μία κάρτα (λευκό φόντο, λεπτό border, shadow-soft), αριστερά «Από / 200€ /μήνα» με χρυσή λεπτομέρεια, δεξιά επεξήγηση + κουμπί κλήσης. Primary κουμπί εκτίμησης αριστερά.
-- `src/lib/translations.ts` — διαγραφή των `lite`, `professional`, `premium` (και του `popularBadge`) στα ελληνικά και αγγλικά· νέο κλειδί `priceValue: "200"` και `priceDetail` (EL/EN) για το δεξί κείμενο. `fromOnly`, `perMonth`, `priceNote`, `ctaPrimary`, `ctaSecondary`保持不变.
+- `src/lib/translations.ts` — διαγραφή των `lite`, `professional`, `premium` (και του `popularBadge`) στα ελληνικά και αγγλικά· νέο κλειδί `priceValue: "200"` και `priceDetail` (EL/EN) για το δεξί κείμενο. `fromOnly`, `perMonth`, `priceNote`, `ctaPrimary`, `ctaSecondary` παραμένουν ως έχουν.
 - Η ετικέτα «Τιμές & πακέτα» στη μπάρα πλοήγησης και το κουμπί του Hero παραμένουν ως έχουν.
