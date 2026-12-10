@@ -10,7 +10,7 @@ export type Database = {
   // Allows to automatically instantiate createClient with right options
   // instead of createClient<Database, { PostgrestVersion: 'XX' }>(URL, KEY)
   __InternalSupabase: {
-    PostgrestVersion: "14.5"
+    PostgrestVersion: "13.0.5"
   }
   public: {
     Tables: {
@@ -24,6 +24,7 @@ export type Database = {
           last_submission_at: string
           submission_count: number
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -51,16 +52,17 @@ export type Database = {
           id: string
           place_id: string
           rating: string
-          reviews: Json
+          reviews: NonNullable<Json>
           total_reviews: number
         }
+        ComputedFields: never
         Insert: {
           cached_at?: string
           created_at?: string
           id?: string
           place_id: string
           rating: string
-          reviews: Json
+          reviews: NonNullable<Json>
           total_reviews: number
         }
         Update: {
@@ -69,7 +71,7 @@ export type Database = {
           id?: string
           place_id?: string
           rating?: string
-          reviews?: Json
+          reviews?: NonNullable<Json>
           total_reviews?: number
         }
         Relationships: []
@@ -83,6 +85,7 @@ export type Database = {
           last_request_at: string
           request_count: number
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           first_request_at?: string
@@ -106,12 +109,18 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
-      cleanup_old_google_reviews_cache: { Args: never; Returns: undefined }
-      cleanup_old_google_reviews_rate_limits: {
-        Args: never
+      cleanup_old_google_reviews_cache: {
+        Args: Record<PropertyKey, never>
         Returns: undefined
       }
-      cleanup_old_rate_limits: { Args: never; Returns: undefined }
+      cleanup_old_google_reviews_rate_limits: {
+        Args: Record<PropertyKey, never>
+        Returns: undefined
+      }
+      cleanup_old_rate_limits: {
+        Args: Record<PropertyKey, never>
+        Returns: undefined
+      }
     }
     Enums: {
       [_ in never]: never
