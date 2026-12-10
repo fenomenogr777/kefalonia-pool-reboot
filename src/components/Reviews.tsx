@@ -12,7 +12,7 @@ const Reviews = () => {
   const featuredReview = t.reviews.reviews?.[0];
 
   return (
-    <section id="reviews" className="py-24 sm:py-32 bg-secondary/30">
+    <section id="reviews" className="py-28 sm:py-36 bg-background">
       <div ref={ref} className="container mx-auto px-6">
         <a 
           href={googleReviewsUrl}
@@ -33,14 +33,14 @@ const Reviews = () => {
                 />
               ))}
             </div>
-            <span className={`text-4xl font-bold text-charcoal transition-all duration-500 ${
+            <span className={`text-5xl font-light text-charcoal transition-all duration-500 ${
               isVisible ? 'opacity-100' : 'opacity-0'
             }`} style={{ transitionDelay: '500ms' }}>
               5.0
             </span>
           </div>
           
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-semibold text-charcoal mb-4 group-hover:text-primary transition-colors">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-light tracking-tight text-charcoal mb-4 group-hover:text-primary transition-colors">
             {t.reviews.title}
           </h2>
           

@@ -20,8 +20,8 @@ const Hero = () => {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  const scrollToPricing = () => {
-    document.getElementById('pricing')?.scrollIntoView({ behavior: 'smooth' });
+  const scrollToContact = () => {
+    document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
   };
 
   return (
@@ -41,15 +41,16 @@ const Hero = () => {
       {/* Content Container */}
       <div ref={ref} className="relative z-10 container mx-auto px-6 sm:px-8 py-32 sm:py-40 text-center max-w-4xl">
         {/* Eyebrow Text */}
-        <div className="inline-flex items-center gap-3 px-5 py-2.5 mb-10 bg-white/5 backdrop-blur-sm rounded-full border border-primary/30 animate-fade-in">
-          <div className="w-2 h-2 bg-primary rounded-full animate-[pulse_2s_ease-in-out_infinite]" />
-          <span className="text-xs font-semibold text-primary tracking-widest uppercase">{t.hero.eyebrow}</span>
+        <div className="flex items-center justify-center gap-4 mb-10 animate-fade-in">
+          <span className="h-px w-10 bg-primary" />
+          <span className="text-xs font-semibold text-primary tracking-[0.3em] uppercase">{t.hero.eyebrow}</span>
+          <span className="h-px w-10 bg-primary" />
         </div>
 
         {/* Main Heading */}
-        <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-semibold text-white mb-8 animate-fade-in leading-[1.1] tracking-tight drop-shadow-lg">
+        <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-light text-white mb-8 animate-fade-in leading-[1.05] tracking-tight drop-shadow-lg">
           <span className="block mb-3">{t.hero.title}</span>
-          <span className="block text-primary font-semibold">
+          <span className="block text-primary font-medium">
             {t.hero.subtitle}
           </span>
         </h1>
@@ -63,7 +64,7 @@ const Hero = () => {
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-stretch sm:items-center animate-scale-in mb-16 max-w-lg mx-auto">
           <Button 
             size="lg"
-            onClick={scrollToPricing}
+            onClick={scrollToContact}
             className="w-full sm:w-auto sm:min-w-[200px] h-14 text-base font-semibold bg-primary text-charcoal hover:bg-primary/90 shadow-gold hover:shadow-elegant transition-all duration-300 hover:scale-[1.02]"
           >
             {t.hero.pricingButton}
@@ -75,7 +76,7 @@ const Hero = () => {
             asChild
             className="w-full sm:w-auto sm:min-w-[180px] h-14 text-base font-semibold bg-transparent border-white/30 text-white hover:bg-white/10 hover:border-primary/50 transition-all duration-300 hover:scale-[1.02]"
           >
-            <a href="tel:6987404210" className="flex items-center justify-center gap-2">
+            <a href="tel:+306987404210" className="flex items-center justify-center gap-2">
               <Phone className="h-5 w-5" />
               {t.hero.phone}
             </a>
@@ -120,19 +121,17 @@ const Hero = () => {
         </div>
 
         {/* Trust Indicators with Animated Counters */}
-        <div className="flex flex-col sm:flex-row flex-wrap justify-center gap-6 sm:gap-10 text-white/70 text-sm font-medium animate-fade-in-up">
-          <div className="flex items-center justify-center gap-2">
-            <div className="w-1.5 h-1.5 bg-primary rounded-full" />
-            <span className="text-primary font-bold text-lg">{yearsCount}+</span>
+        <div className="grid grid-cols-3 max-w-2xl mx-auto border-t border-white/15 pt-8 text-white/70 text-xs sm:text-sm font-medium animate-fade-in-up">
+          <div className="flex flex-col items-center gap-1 px-2 text-center">
+            <span className="text-primary font-light text-3xl sm:text-4xl">{yearsCount}+</span>
             <span>{t.hero.trustIndicators.experience.replace(/\d+\+?\s*/, '')}</span>
           </div>
-          <div className="flex items-center justify-center gap-2">
-            <div className="w-1.5 h-1.5 bg-primary rounded-full" />
-            <span className="text-primary font-bold text-lg">{clientsCount}+</span>
+          <div className="flex flex-col items-center gap-1 px-2 text-center">
+            <span className="text-primary font-light text-3xl sm:text-4xl">{clientsCount}+</span>
             <span>{t.hero.trustIndicators.clients.replace(/\d+\+?\s*/, '')}</span>
           </div>
-          <div className="flex items-center justify-center gap-2">
-            <div className="w-1.5 h-1.5 bg-primary rounded-full" />
+          <div className="flex flex-col items-center gap-1 px-2 text-center">
+            <span className="text-primary font-light text-3xl sm:text-4xl">24/7</span>
             <span>{t.hero.trustIndicators.service}</span>
           </div>
         </div>

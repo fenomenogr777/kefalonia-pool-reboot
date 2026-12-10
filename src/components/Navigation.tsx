@@ -17,7 +17,6 @@ const Navigation = () => {
 
   const navLinks = useMemo(() => [
     { label: t.nav.home, href: '#home' },
-    { label: t.nav.pricing, href: '#pricing' },
     { label: t.nav.whyUs, href: '#why-choose-us' },
     { label: t.nav.gallery, href: '#gallery' },
     { label: t.nav.reviews, href: '#reviews' },
@@ -43,7 +42,7 @@ const Navigation = () => {
     <nav 
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         isScrolled 
-          ? 'bg-background/95 backdrop-blur-md shadow-subtle border-b border-border' 
+          ? 'bg-background/80 backdrop-blur-xl shadow-subtle border-b border-border' 
           : 'bg-transparent'
       }`}
     >
@@ -80,6 +79,14 @@ const Navigation = () => {
               </button>
             ))}
             
+            <Button
+              size="sm"
+              onClick={() => scrollToSection('#contact')}
+              className="bg-primary text-charcoal hover:bg-primary/90 font-semibold rounded-full px-5"
+            >
+              {t.hero.estimate}
+            </Button>
+
             {/* Language Switcher */}
             <DropdownMenu>
               <DropdownMenuTrigger asChild>

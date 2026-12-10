@@ -1,9 +1,9 @@
 import Navigation from "@/components/Navigation";
 import Hero from "@/components/Hero";
 import WhyChooseUs from "@/components/WhyChooseUs";
-import Pricing from "@/components/Pricing";
 import Reviews from "@/components/Reviews";
 import Gallery from "@/components/Gallery";
+import CtaBand from "@/components/CtaBand";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 
@@ -13,10 +13,10 @@ const Index = () => {
       <Navigation />
       <main>
         <Hero />
-        <Pricing />
         <WhyChooseUs />
         <Gallery />
         <Reviews />
+        <CtaBand />
         <Contact />
       </main>
       <Footer />
@@ -25,4 +25,3 @@ const Index = () => {
 };
 
 export default Index;
-

@@ -29,13 +29,13 @@ const Gallery = () => {
   ];
 
   return (
-    <section id="gallery" className="py-24 sm:py-32 bg-background">
+    <section id="gallery" className="py-28 sm:py-36 bg-secondary/30">
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
           <span className="text-sm font-semibold text-primary tracking-widest uppercase mb-4 block">
             ΤΑ ΕΡΓΑ ΜΑΣ
           </span>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-semibold text-charcoal mb-4">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-light tracking-tight text-charcoal mb-4">
             {t.gallery.title}
           </h2>
           <p className="text-lg text-muted-foreground max-w-xl mx-auto">
@@ -48,7 +48,7 @@ const Gallery = () => {
           {images.map((image, index) => (
             <div
               key={index}
-              className={`group relative overflow-hidden rounded-xl cursor-pointer break-inside-avoid transition-all duration-500 hover:shadow-elegant ${
+              className={`group relative overflow-hidden rounded-2xl cursor-pointer break-inside-avoid transition-all duration-500 hover:shadow-elegant ${
                 isVisible ? "opacity-100 scale-100" : "opacity-0 scale-95"
               }`}
               style={{
